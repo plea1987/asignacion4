@@ -1,0 +1,19 @@
+body {
+
+    color: white;
+}
+
+.formulario{
+    background-color: #28a745;
+}
+h3 {
+    display: flex;
+    padding: 5px;
+    margin-top: 7px;
+    justify-content: center;
+}
+
+nav {
+    background-color: #28a745;
+}
+
